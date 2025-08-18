@@ -1,0 +1,8 @@
+export default function Home() {
+  return (
+    <div>
+      <h1>Welcome to PanArab Shop</h1>
+      <p>Your gateway to products across the Arab world.</p>
+    </div>
+  );
+}
